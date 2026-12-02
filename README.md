@@ -46,6 +46,6 @@ Die Bildstrecke zeigt alle Kacheln mit kurzen Erklärungen, deutsch und englisch
 
 Christian Metzger, Ruhr-Universität Bochum, <christian.metzger@ruhr-uni-bochum.de>
 
-Christian Metzger ist nur für den Inhalt dieser Repositories verantwortlich, also für den Teil des Projekts, den die Ruhr-Universität Bochum beisteuert. Das betrifft nicht die Plattform POLARIS selbst und nicht die übrigen Teile von KI:edu.nrw. Ansprechpersonen dafür stehen auf der [Projektseite](https://ki-edu-nrw.ruhr-uni-bochum.de/ueber-das-projekt/phase-2/learning-analytics/).
+Ansprechperson für den Inhalt dieser Repositories ist Christian Metzger, also für den Teil des Projekts, den die Ruhr-Universität Bochum beisteuert. Für die Plattform POLARIS selbst und die übrigen Teile von KI:edu.nrw sind andere zuständig, die Ansprechpersonen stehen auf der [Projektseite](https://ki-edu-nrw.ruhr-uni-bochum.de/ueber-das-projekt/phase-2/learning-analytics/).
 
-*Christian Metzger is responsible only for the content of these repositories, that is, for the part of the project contributed by Ruhr-Universität Bochum. This does not cover the POLARIS platform itself or the other parts of KI:edu.nrw. Contacts for those are listed on the [project page](https://ki-edu-nrw.ruhr-uni-bochum.de/ueber-das-projekt/phase-2/learning-analytics/).*
+*The contact for the content of these repositories is Christian Metzger, that is, for the part of the project contributed by Ruhr-Universität Bochum. For the POLARIS platform itself and the other parts of KI:edu.nrw, other people are in charge; their contacts are listed on the [project page](https://ki-edu-nrw.ruhr-uni-bochum.de/ueber-das-projekt/phase-2/learning-analytics/).*

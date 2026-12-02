@@ -27,6 +27,9 @@ Die zweite Phase von KI:edu.nrw wird vom **Ministerium für Kultur und Wissensch
 
 *The second phase of KI:edu.nrw is funded by the **Ministry of Culture and Science of the State of North Rhine-Westphalia** under the umbrella of **Digitale Hochschule NRW**.*
 
+<img src="images/foerderung-mkw-nrw.jpg" alt="Gefördert durch: Ministerium für Kultur und Wissenschaft des Landes Nordrhein-Westfalen" width="300">
+<img src="images/foerderung-dh-nrw.png" alt="Ein Kooperationsvorhaben empfohlen durch die Digitale Hochschule NRW" width="300">
+
 ## Repositories
 
 | Repository | Inhalt / Content |

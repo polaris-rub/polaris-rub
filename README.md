@@ -1,4 +1,4 @@
-# POLARIS an der Ruhr-Universität Bochum · POLARIS at Ruhr-Universität Bochum
+# POLARIS an der Ruhr-Universität Bochum<br>POLARIS at Ruhr-Universität Bochum
 
 Hier liegen die Ergebnisse des Learning-Analytics-Prototyps der Ruhr-Universität Bochum. Es sind Prototypen und kein produktiver Code. Andere Hochschulen sind eingeladen, sie anzusehen, zu nutzen und weiterzuentwickeln.
 

@@ -34,7 +34,7 @@ Die zweite Phase von KI:edu.nrw wird vom **Ministerium für Kultur und Wissensch
 | Repository | Inhalt / Content |
 | --- | --- |
 | [polaris-dashboard-tiles](https://github.com/polaris-rub/polaris-dashboard-tiles) | Dashboard-Kacheln (JavaScript) und sechs Analyse-Engines (Python) für Learning Analytics mit Moodle und Polaris, mit Beispielen, Tests und Bildstrecke. Prototyp, GPL v3 oder später.<br>*Dashboard tiles (JavaScript) and six analytic engines (Python) for learning analytics with Moodle and Polaris, with examples, tests and a picture tour. Prototype, GPL v3 or later.* |
-| [demo-links](https://github.com/polaris-rub/demo-links) | Quelltext der [Link-Seite zu den Demos](https://polaris-rub.github.io/demo-links/), mit Praxisbeispiel Visual Editor und der Seite "Von den Rohdaten zur Grafik".<br>*Source of the [page with links to the demos](https://polaris-rub.github.io/demo-links/), with a practical example for the visual editor and a walkthrough from raw data to chart.* |
+| [demo-links](https://github.com/polaris-rub/demo-links) | Quelltext der [Link-Seite zu den Demos](https://polaris-rub.github.io/demo-links/),<br>mit Praxisbeispiel Visual Editor und der Seite "Von den Rohdaten zur Grafik".<br>*Source of the [page with links to the demos](https://polaris-rub.github.io/demo-links/),<br>with a practical example for the visual editor and a walkthrough from raw data to chart.* |
 
 ## Zum Einstieg · Getting started
 

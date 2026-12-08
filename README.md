@@ -4,6 +4,12 @@ Hier liegen die Ergebnisse des Learning-Analytics-Prototyps der Ruhr-Universitä
 
 *This is where the results of the learning analytics prototype from Ruhr-Universität Bochum are published. They are prototypes, not production software. Other universities are welcome to look at them, reuse them and develop them further.*
 
+> ### POLARIS selbst: das Git der RWTH Aachen · POLARIS itself: the RWTH Aachen Git
+>
+> Die Plattform POLARIS ist Open Source und liegt im GitLab der RWTH Aachen: **<https://git.rwth-aachen.de/polaris>**
+>
+> *The POLARIS platform is open source and hosted in the GitLab of RWTH Aachen University: **<https://git.rwth-aachen.de/polaris>***
+
 ## Das Projekt · The project
 
 Die Ergebnisse entstanden im Projekt [KI:edu.nrw](https://ki-edu-nrw.ruhr-uni-bochum.de/ueber-das-projekt/phase-2/), und zwar im Teilprojekt [Learning Analytics](https://ki-edu-nrw.ruhr-uni-bochum.de/ueber-das-projekt/phase-2/learning-analytics/). Das Teilprojekt entwickelt die Plattform [POLARIS](https://ki-edu-nrw.ruhr-uni-bochum.de/ueber-das-projekt/phase-2/learning-analytics/polaris/) (Provider Oriented Open Learning Analytics) mit, die Lerndaten aus verschiedenen Quellsystemen zusammenführt und Rollen und Einwilligungen verwaltet. Die Dashboard-Kacheln und Analyse-Engines in diesen Repositories zeigen, wie sich damit Learning Analytics in Moodle umsetzen lassen.
